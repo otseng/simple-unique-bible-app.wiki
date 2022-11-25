@@ -1,3 +1,7 @@
+## How can I access the Simple Unique Bible Viewer?
+
+[https://uniquebibleapp.com](https://uniquebibleapp.com/)
+
 ## How do I select a chapter for a Bible?
 
 Click on the the Bible chapter button (eg Genesis 1) to see the list of chapters.
