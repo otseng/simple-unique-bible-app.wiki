@@ -10,4 +10,17 @@ If you search with quotes, it will do an exact match.  `"glory of god"` will mat
 
 Searches are case-insensitive.
 
+## How do I bookmark a verse?
+
+Click on the verse reference to bring up the verse menu.  Then click on "Add bookmark".
+
+## Where are bookmarks stored?
+
+All information, including bookmarks, are stored in your browser local session.
+
+## Are verse highlights saved?
+
+No, it only affects the current page and does not permanently highlight a verse.  
+
+
 
