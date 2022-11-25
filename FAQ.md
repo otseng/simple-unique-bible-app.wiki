@@ -1,6 +1,6 @@
 ## How can I access the Simple Unique Bible Viewer?
 
-[https://uniquebibleapp.com](https://uniquebibleapp.com/)
+[https://simple.uniquebibleapp.com](https://simple.uniquebibleapp.com/)
 
 ## How do I select a chapter for a Bible?
 
