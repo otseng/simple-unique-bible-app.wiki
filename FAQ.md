@@ -26,13 +26,13 @@ Click on the verse reference to bring up the verse menu.  Then click on "Add boo
 
 All information, including bookmarks, are stored in your browser local session.
 
-## What does "Share bookmarks" do?
+## What is "Share bookmarks"?
 
-It allows you to share a link that allows another user to view your bookmarks.  
+It allows you to share a link that allows another user to view your bookmarks.  You can either share the links with the QR code or copy the link into your clipboard.
 
 Here's an example of a shared bookmarks link:
 
 [https://simple.uniquebibleapp.com/bookmark/read?bm=/bible/CUV/John/3!v3_16&bm=/bible/KJV/John/3!v3_16&bm=/bible/TRLIT/John/3!v3_16](https://simple.uniquebibleapp.com/bookmark/read?bm=/bible/CUV/John/3!v3_16&bm=/bible/KJV/John/3!v3_16&bm=/bible/TRLIT/John/3!v3_16)
 
-This is useful if you want to prepare a message and share all your Bible references to your audience.
+This is useful if you want to give a message and share all your Bible references with your audience.
  
