@@ -10,6 +10,10 @@ If you search with quotes, it will do an exact match.  `"glory of god"` will mat
 
 Searches are case-insensitive.
 
+## Are verse highlights saved?
+
+No, it only affects the current page and does not permanently highlight a verse.  
+
 ## How do I bookmark a verse?
 
 Click on the verse reference to bring up the verse menu.  Then click on "Add bookmark".
@@ -18,9 +22,13 @@ Click on the verse reference to bring up the verse menu.  Then click on "Add boo
 
 All information, including bookmarks, are stored in your browser local session.
 
-## Are verse highlights saved?
+## What does "Share bookmarks" do?
 
-No, it only affects the current page and does not permanently highlight a verse.  
+It allows you to share a link that allows another user to load your bookmarks.  
 
+Here's an example of a shared bookmarks link:
 
+[https://simple.uniquebibleapp.com/bookmark/read?bm=/bible/CUV/John/3!v3_16&bm=/bible/KJV/John/3!v3_16&bm=/bible/TRLIT/John/3!v3_16](https://simple.uniquebibleapp.com/bookmark/read?bm=/bible/CUV/John/3!v3_16&bm=/bible/KJV/John/3!v3_16&bm=/bible/TRLIT/John/3!v3_16)
 
+This is useful if you want to prepare a message and share all your Bible references to your audience.
+ 
