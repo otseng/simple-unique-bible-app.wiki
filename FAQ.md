@@ -28,7 +28,7 @@ All information, including bookmarks, are stored in your browser local session.
 
 ## What does "Share bookmarks" do?
 
-It allows you to share a link that allows another user to load your bookmarks.  
+It allows you to share a link that allows another user to view your bookmarks.  
 
 Here's an example of a shared bookmarks link:
 
