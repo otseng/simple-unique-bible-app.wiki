@@ -28,9 +28,13 @@ Searches are case-insensitive.
 
 No, it only affects the current page and does not permanently highlight a verse.  
 
-## How do I bookmark a verse?
+## How do I bookmark a Bible verse?
 
 Click on the verse reference to bring up the verse menu.  Then click on "Add bookmark".
+
+## How do I bookmark a book chapter?
+
+Click on the chapter title to show the "Add bookmark" button.
 
 ## Where are bookmarks stored?
 
