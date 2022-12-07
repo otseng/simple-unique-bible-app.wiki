@@ -8,9 +8,9 @@ It is simple to access.  Simply point your browser to [uniquebibleapp.com](https
 
 It is simple to install.  Once you load it on your mobile browser, select "Share" and add it to your home screen.
 
-It is simple to share.  In the About page, show the QR code to share the app.
-
 It is simple to use.  The app is designed to be mobile friendly with a simple interface.
+
+It is simple to share.  In the About page, show the QR code to share the app.
 
 ## How do I select a chapter for a Bible?
 
