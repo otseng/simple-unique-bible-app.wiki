@@ -4,7 +4,7 @@
 
 ## Why is it called Simple Unique Bible Viewer?
 
-It is simple to access.  Simply point your browser to [https://uniquebibleapp.com](https://simple.uniquebibleapp.com/).
+It is simple to access.  Simply point your browser to [uniquebibleapp.com](https://simple.uniquebibleapp.com/).
 
 It is simple to install.  Once you load it on your mobile browser, select "Share" and add it to your home screen.
 
