@@ -1,6 +1,6 @@
 ## How can I access the Simple Unique Bible Viewer?
 
-[https://simple.uniquebibleapp.com](https://simple.uniquebibleapp.com/)
+[https://uniquebibleapp.com](https://simple.uniquebibleapp.com/)
 
 ## Why is it called Simple Unique Bible Viewer?
 
