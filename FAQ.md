@@ -16,6 +16,10 @@ It is simple to share.  In the About page, show the QR code to share the app.
 
 Click on the the Bible chapter button (eg Genesis 1) to see the list of chapters.
 
+## Why doesn't it contain popular translations like ESV, NIV, NASB, etc?
+
+Only public domain translations are available on the app.  Most modern translations are copyrighted and not freely distributable.
+
 ## What are the search options?
 
 Words in a search will match verses that contain all words.  If you search for `glory god`, it will find verses that have the word `glory` followed by `god`.
