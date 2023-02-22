@@ -50,3 +50,6 @@ Here's an example of a shared bookmarks link:
 
 This is useful if you want to give a message and share all your Bible references with your audience.
  
+## If this is the simple version, where is the full-blown version?
+
+[https://github.com/eliranwong/UniqueBible](https://github.com/eliranwong/UniqueBible)
